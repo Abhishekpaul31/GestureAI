@@ -1,0 +1,14 @@
+# Generated/trained artifacts — large or personal, don't need to be in version control
+gesture_data.csv
+gesture_model.pkl
+hand_landmarker.task
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
